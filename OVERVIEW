@@ -1,0 +1,12 @@
+Orbit Defense is a 2D WebGL-ready prototype where a player-controlled shield orbits
+around a core to block incoming bullets. Click or tap the screen to reverse the
+shield's rotation direction while you try to survive for as long as possible.
+
+Setup
+- Open Assets/Scenes/SampleScene.unity in Unity 2022 LTS or newer.
+- Ensure Canvas + EventSystem exist, GameManager has Core/Player/Bullet prefabs assigned.
+- Run the scene and click/tap to reverse the shield.
+- After Game Over, hit the Restart button (wired to GameManager.RestartGame).
+
+Build tip: target WebGL with touch input enabled so the shield reversal works on
+mobile browsers.
